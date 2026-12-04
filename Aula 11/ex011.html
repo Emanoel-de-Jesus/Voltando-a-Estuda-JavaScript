@@ -7,7 +7,7 @@
 </head>
 <body>
     <h1>Sua nacionalidade</h1>
-    Voc? Nasceu em que pais? <input type="text" id="txtpais">
+    Você Nasceu em que pais? <input type="text" id="txtpais">
     <input type="button" value="Verificar" onclick="verificar()">
     <div id="res"></div>
     <script>
@@ -16,14 +16,13 @@
             const res = document.querySelector('#res')
             const pais = txtp.value.trim().toLowerCase();
             if (pais == "brasil") {
-                res.innerHTML = `<p>Voc? ? <strong>BRASILEIRO</strong></p>`
+                res.innerHTML = `<p>Você é <strong>BRASILEIRO</strong></p>`
             } else {
-                res.innerHTML = `<p>Voc? ? <strong>Estrangeiro</strong></p>`
+                res.innerHTML = `<p>Você é <strong>Estrangeiro</strong></p>`
             }
         }
 
     </script>
 
-
 </body>
-</html>
+</html>

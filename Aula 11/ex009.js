@@ -1,7 +1,7 @@
-const pais = "Fran?a"
+const pais = "França"
 console.log(`Vivendo em ${pais}`)
 if (pais == "Brasil") {
-    console.log(`Voc? ? Brasileiro!`)
+    console.log(`Você é Brasileiro!`)
 } else {
-    console.log(`Voc? ? Estrangeiro!`)
-}
+    console.log(`Você é Estrangeiro!`)
+}

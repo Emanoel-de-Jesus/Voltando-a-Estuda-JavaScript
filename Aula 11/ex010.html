@@ -16,14 +16,14 @@
             const txtv = document.querySelector('#txtvel')
             const res = document.querySelector('#res')
             const vel = Number(txtv.value)
-            res.innerHTML = `<p>A velocidade do carro ? <strong>${vel}KM/h</strong></p>`
+            res.innerHTML = `<p>A velocidade do carro é <strong>${vel}KM/h</strong></p>`
             if (vel > 60 ) {
-                res.innerHTML  += '<p>Voc? ultrapassou a velocidade permitida. <strong>MULTADO!</strong></p>'
+                res.innerHTML  += '<p>Você ultrapassou a velocidade permitida. <strong>MULTADO!</strong></p>'
             } else {
-                res.innerHTML += `<p>Sua velocidade ? <strong>${vel}KM/h</strong></p>`
+                res.innerHTML += `<p>Sua velocidade é <strong>${vel}KM/h</strong></p>`
             }
-            res.innerHTML += '<p> Dirija sempre com cinto de seguran?a!</p>'
+            res.innerHTML += '<p> Dirija sempre com cinto de segurança!</p>'
         }
     </script>
 </body>
-</html>
+</html>
